@@ -13,7 +13,7 @@ This wiki guides users through the use of the package. Help files for individual
 The developers can be reached at mstoolkit@googlemail.com
 
 ## Contents
-* Status
+* [Status]
 * Installation
 * Simulation overview
 * Usage
