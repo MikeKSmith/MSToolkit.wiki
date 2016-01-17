@@ -1,4 +1,5 @@
-![MSToolkit logo] (http://mstoolkit.r-forge.r-project.org/index.600px-Mstoolkit_logo_04.jpg)
+![MSToolkit logo] (http://mstoolkit.r-forge.r-project.org/index.600px-Mstoolkit_logo_04.jpg) 
+
 The MSToolkit R package has been written to help users simulate clinical trials, evaluate designs, analysis methodology and quantify operating characteristics through the application of dose and study level decision criteria. 
 
 * Can simulate parallel group, crossover and longitudinal designs
